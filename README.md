@@ -159,7 +159,7 @@ Interactive docs are available at `/docs` and `/redoc` when the backend is runni
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/anas-en-naqadi/Systeme_de_Prediction_du_Cancer_du_Colon.git
+git clone https://github.com/anas-en-naqadi/colon-cancer-prediction.git
 cd Systeme_de_Prediction_du_Cancer_du_Colon
 ```
 
